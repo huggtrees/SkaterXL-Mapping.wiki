@@ -1,7 +1,8 @@
+In Blender:
 1) Select your rail and copy it (I used Crtl C, Crtl V because I want a separate copy not a duplicated instance).
 2) Enter Edit Mode (TAB) and select the faces of the legs.
 3) With all of the legs selected, separate the legs by pressing P and selection.
-
+![](https://cdn.discordapp.com/attachments/858394217566306355/858423679066308628/screenshot_2021-06-26.png)
 4) Repeat step 3 but for each section of the rail.
 
 
